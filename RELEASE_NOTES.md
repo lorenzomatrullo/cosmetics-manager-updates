@@ -1,4 +1,14 @@
 # Cosmetics Manager – Release Notes
+## Cosmetics Manager v1.7.0 (build 62)
+### Features
+- Add every role logo color to the Locker's Nametag tab, applied live in game
+
+### Improvements
+- Remember the picked logo color per account across launches
+- Remove the Nametag logo picker from the Lunar Client view, now handled in game
+
+<br>
+
 ## Cosmetics Manager v1.6.1 (build 61)
 ### Improvements
 - Round the app icon's corners for a more modern look
