@@ -36,10 +36,3 @@ Every release, in its own words, is in the [Release Notes](RELEASE_NOTES.md).
 
 ## About This Repository
 This is the update feed for Cosmetics Manager. It holds the latest release, the `latest.json` feed the app reads, and the release notes. Each release is published here automatically and signed, so the app installs only what came from a real release.
-
-<br>
-
-## License
-Copyright © 2026 Lorenzo Matrullo. All rights reserved. See [LICENSE](LICENSE).
-
-Not affiliated with Mojang, Microsoft, or Lunar Client.
