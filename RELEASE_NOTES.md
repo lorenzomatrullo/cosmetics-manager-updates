@@ -1,0 +1,1 @@
+# Cosmetics Manager – Release Notes

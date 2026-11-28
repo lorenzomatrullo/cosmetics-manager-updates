@@ -1,0 +1,8 @@
+# The setup lives on the "latest" release, never in the repository (it's past GitHub's 100 MB limit).
+*.exe
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
