@@ -1,0 +1,10 @@
+{
+  "version": "1.6.0",
+  "build": "60.a35610e",
+  "sha256": "82f85580ee7d13d96957e61a0d8da0968b7c323051fbfd88b6a97624128bb437",
+  "size": 166602752,
+  "url": "https://github.com/lorenzomatrullo/cosmetics-manager-updates/releases/download/latest/CosmeticsManagerSetup.exe",
+  "notes": "### Features\n- Add automatic updates: new versions download in the background, and the Update button installs them and reopens the app\n\n### Improvements\n- Keep the app open after launching the game, with Hide and Close still in Settings\n- Show no version until one is captured\n\n### Fixes\n- Fix the dark gaps along the bottom of the Slice Slayer Cape",
+  "published": "2026-11-28T11:33:05.665Z",
+  "signature": "FTPE0hxyVm2wRSMvBa25UTgtElABJVlIgl4KUlIMR9KzWcNgyKldlFCTYqR2ZxD+LId/PaFMZqAhp+oCS6EQBQ=="
+}
