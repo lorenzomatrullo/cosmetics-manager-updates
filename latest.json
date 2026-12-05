@@ -1,10 +1,10 @@
 {
-  "version": "1.7.0",
-  "build": "62.23a22d6",
-  "sha256": "ed1f147099f77f6ec2f31f76bb4647ca3eb576717247aece66104d715c3d9eff",
-  "size": 166492160,
+  "version": "1.7.1",
+  "build": "63.50471c7",
+  "sha256": "39e8ccdb5f3eea001ffe1a4f92228b5e2c592e252ec733f210eb4c42345ebbb0",
+  "size": 166493696,
   "url": "https://github.com/lorenzomatrullo/cosmetics-manager-updates/releases/download/latest/CosmeticsManagerSetup.exe",
-  "notes": "### Features\n- Add every role logo color to the Locker's Nametag tab, applied live in game\n\n### Improvements\n- Remember the picked logo color per account across launches\n- Remove the Nametag logo picker from the Lunar Client view, now handled in game",
-  "published": "2026-11-28T14:43:54.109Z",
-  "signature": "weNe1w9u2++bcK29KxyhHl9XYznCnjnI67omfpNUaWaUGD6FZpozGsXJu+L4VPlBXidNLGez7HXPK6ishGwbAw=="
+  "notes": "### Features\n- Add the Nacreous Cape (Dungeons) from The Humblers Awaken DLC\n\n### Improvements\n- Name, describe and date it from the Minecraft Wiki",
+  "published": "2026-12-05T09:49:48.763Z",
+  "signature": "joiJ9Uvc6diho/9zZ3XUJ9lJVYcSGfITUMk2CQQCE7kJ4sDKBJFF6B+7rrzYS6EB28ntnyg9owCD2NCteIVzAg=="
 }

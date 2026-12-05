@@ -1,4 +1,13 @@
 # Cosmetics Manager – Release Notes
+## Cosmetics Manager v1.7.1 (build 63)
+### Features
+- Add the Nacreous Cape (Dungeons) from The Humblers Awaken DLC
+
+### Improvements
+- Name, describe and date it from the Minecraft Wiki
+
+<br>
+
 ## Cosmetics Manager v1.7.0 (build 62)
 ### Features
 - Add every role logo color to the Locker's Nametag tab, applied live in game
