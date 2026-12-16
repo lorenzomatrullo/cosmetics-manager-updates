@@ -1,4 +1,12 @@
 # Cosmetics Manager – Release Notes
+## Cosmetics Manager v1.7.3 (build 65)
+### Improvements
+- Remember the Locker's "none" Lunar+ tile per account, so the plus stays hidden across launches and reconnects
+- Keep the hidden plus when pruning removed accounts from the Locker state
+- Document the hidden Lunar+ plus
+
+<br>
+
 ## Cosmetics Manager v1.7.2 (build 64)
 ### Improvements
 - Free a player's previous cape texture when their cape changes on 26.4

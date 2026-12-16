@@ -1,10 +1,10 @@
 {
-  "version": "1.7.2",
-  "build": "64.bbaae1d",
-  "sha256": "58fce05faa734b93451e6b99e9ee702ac3aca44a6aed72eb14bad7879c8af345",
-  "size": 166494720,
+  "version": "1.7.3",
+  "build": "65.8d964a8",
+  "sha256": "af27455541fefefecbd66ec461d4df70e3bc130b6979870d80e9eda5ba6f5604",
+  "size": 166495744,
   "url": "https://github.com/lorenzomatrullo/cosmetics-manager-updates/releases/download/latest/CosmeticsManagerSetup.exe",
-  "notes": "### Improvements\n- Free a player's previous cape texture when their cape changes on 26.4\n\n### Fixes\n- Fix Locker capes not showing on Minecraft 26.4, which replaced the game's texture classes",
-  "published": "2026-12-16T18:38:15.322Z",
-  "signature": "PSfRZkeYOQGfG77lnLQmHdGQfiPsyqRGCdtcDiCRfmRa8gegb0OgmjdB31mTlu/N5JHkfItqM6bfHKWuMWteDg=="
+  "notes": "### Improvements\n- Remember the Locker's \"none\" Lunar+ tile per account, so the plus stays hidden across launches and reconnects\n- Keep the hidden plus when pruning removed accounts from the Locker state\n- Document the hidden Lunar+ plus",
+  "published": "2026-12-16T19:51:31.315Z",
+  "signature": "+IBAfzigiNpF8Z7y45PA02KNIatR7sMXHCvfAKc3QQRZWpuSWirbzHV83nXS6GaoUs4013IlimtTTWiY2+2/AQ=="
 }
