@@ -1,4 +1,13 @@
 # Cosmetics Manager – Release Notes
+## Cosmetics Manager v1.7.2 (build 64)
+### Improvements
+- Free a player's previous cape texture when their cape changes on 26.4
+
+### Fixes
+- Fix Locker capes not showing on Minecraft 26.4, which replaced the game's texture classes
+
+<br>
+
 ## Cosmetics Manager v1.7.1 (build 63)
 ### Features
 - Add the Nacreous Cape (Dungeons) from The Humblers Awaken DLC

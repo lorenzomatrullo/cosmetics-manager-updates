@@ -1,10 +1,10 @@
 {
-  "version": "1.7.1",
-  "build": "63.50471c7",
-  "sha256": "39e8ccdb5f3eea001ffe1a4f92228b5e2c592e252ec733f210eb4c42345ebbb0",
-  "size": 166493696,
+  "version": "1.7.2",
+  "build": "64.bbaae1d",
+  "sha256": "58fce05faa734b93451e6b99e9ee702ac3aca44a6aed72eb14bad7879c8af345",
+  "size": 166494720,
   "url": "https://github.com/lorenzomatrullo/cosmetics-manager-updates/releases/download/latest/CosmeticsManagerSetup.exe",
-  "notes": "### Features\n- Add the Nacreous Cape (Dungeons) from The Humblers Awaken DLC\n\n### Improvements\n- Name, describe and date it from the Minecraft Wiki",
-  "published": "2026-12-05T09:49:48.763Z",
-  "signature": "joiJ9Uvc6diho/9zZ3XUJ9lJVYcSGfITUMk2CQQCE7kJ4sDKBJFF6B+7rrzYS6EB28ntnyg9owCD2NCteIVzAg=="
+  "notes": "### Improvements\n- Free a player's previous cape texture when their cape changes on 26.4\n\n### Fixes\n- Fix Locker capes not showing on Minecraft 26.4, which replaced the game's texture classes",
+  "published": "2026-12-16T18:38:15.322Z",
+  "signature": "PSfRZkeYOQGfG77lnLQmHdGQfiPsyqRGCdtcDiCRfmRa8gegb0OgmjdB31mTlu/N5JHkfItqM6bfHKWuMWteDg=="
 }
