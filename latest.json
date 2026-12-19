@@ -1,10 +1,10 @@
 {
-  "version": "1.7.3",
-  "build": "65.8d964a8",
-  "sha256": "af27455541fefefecbd66ec461d4df70e3bc130b6979870d80e9eda5ba6f5604",
-  "size": 166495744,
+  "version": "1.7.4",
+  "build": "66.2e7f6a6",
+  "sha256": "17768790697fd98baa571493434877bf118989be98c4b8504f3413c9aa089802",
+  "size": 166483456,
   "url": "https://github.com/lorenzomatrullo/cosmetics-manager-updates/releases/download/latest/CosmeticsManagerSetup.exe",
-  "notes": "### Improvements\n- Remember the Locker's \"none\" Lunar+ tile per account, so the plus stays hidden across launches and reconnects\n- Keep the hidden plus when pruning removed accounts from the Locker state\n- Document the hidden Lunar+ plus",
-  "published": "2026-12-16T19:51:31.315Z",
-  "signature": "+IBAfzigiNpF8Z7y45PA02KNIatR7sMXHCvfAKc3QQRZWpuSWirbzHV83nXS6GaoUs4013IlimtTTWiY2+2/AQ=="
+  "notes": "### Improvements\n- Follow the account the game is signed in as, not the stand-in player Lunar's menus show, so a hidden Lunar+ plus picked at the menu is remembered\n- Remove the menu theme unlock, so Select Theme shows only Lunar's own themes\n- Document how the Locker follows the signed-in account\n- Drop the menu themes from the README and build notes\n\n### Fixes\n- Stop saving what the menu's stand-in player wears\n- Stop passing the theme unlock flag to the game",
+  "published": "2026-12-19T11:11:40.698Z",
+  "signature": "WiCrDrXBVOT79PUy+TOfU5UJuTJpTQvRivCxcFNAj4lMFrb8qs18ot4PB2MNaN7fL3bt4CXTEksg3Xn+ErSjBQ=="
 }

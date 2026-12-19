@@ -1,4 +1,17 @@
 # Cosmetics Manager – Release Notes
+## Cosmetics Manager v1.7.4 (build 66)
+### Improvements
+- Follow the account the game is signed in as, not the stand-in player Lunar's menus show, so a hidden Lunar+ plus picked at the menu is remembered
+- Remove the menu theme unlock, so Select Theme shows only Lunar's own themes
+- Document how the Locker follows the signed-in account
+- Drop the menu themes from the README and build notes
+
+### Fixes
+- Stop saving what the menu's stand-in player wears
+- Stop passing the theme unlock flag to the game
+
+<br>
+
 ## Cosmetics Manager v1.7.3 (build 65)
 ### Improvements
 - Remember the Locker's "none" Lunar+ tile per account, so the plus stays hidden across launches and reconnects
