@@ -1,4 +1,13 @@
 # Cosmetics Manager – Release Notes
+## Cosmetics Manager v1.7.5 (build 67)
+### Features
+- Add the Pounce, Winter Wings and Cold Shoulder capes from the Snowball Showdown event
+
+### Improvements
+- Name, describe and date them from the Minecraft Wiki
+
+<br>
+
 ## Cosmetics Manager v1.7.4 (build 66)
 ### Improvements
 - Follow the account the game is signed in as, not the stand-in player Lunar's menus show, so a hidden Lunar+ plus picked at the menu is remembered

@@ -1,10 +1,10 @@
 {
-  "version": "1.7.4",
-  "build": "66.2e7f6a6",
-  "sha256": "17768790697fd98baa571493434877bf118989be98c4b8504f3413c9aa089802",
-  "size": 166483456,
+  "version": "1.7.5",
+  "build": "67.7f43007",
+  "sha256": "9a38daae896e8ca33ac1cd99517f21c35003b6470ab56b88daa2ba7deb5b2d52",
+  "size": 166487552,
   "url": "https://github.com/lorenzomatrullo/cosmetics-manager-updates/releases/download/latest/CosmeticsManagerSetup.exe",
-  "notes": "### Improvements\n- Follow the account the game is signed in as, not the stand-in player Lunar's menus show, so a hidden Lunar+ plus picked at the menu is remembered\n- Remove the menu theme unlock, so Select Theme shows only Lunar's own themes\n- Document how the Locker follows the signed-in account\n- Drop the menu themes from the README and build notes\n\n### Fixes\n- Stop saving what the menu's stand-in player wears\n- Stop passing the theme unlock flag to the game",
-  "published": "2026-12-19T11:11:40.698Z",
-  "signature": "WiCrDrXBVOT79PUy+TOfU5UJuTJpTQvRivCxcFNAj4lMFrb8qs18ot4PB2MNaN7fL3bt4CXTEksg3Xn+ErSjBQ=="
+  "notes": "### Features\n- Add the Pounce, Winter Wings and Cold Shoulder capes from the Snowball Showdown event\n\n### Improvements\n- Name, describe and date them from the Minecraft Wiki",
+  "published": "2026-12-23T09:46:10.144Z",
+  "signature": "XbNeywH+PakGAKQfsYQ7RBociZx3ks4qOR2WXHACKntJz3Owef7iuZDzQDZl1hPUTXBtFJK+zVwQklTrjBlsDA=="
 }
