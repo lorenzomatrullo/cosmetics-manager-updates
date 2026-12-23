@@ -1,4 +1,11 @@
 # Cosmetics Manager – Release Notes
+## Cosmetics Manager v1.7.6 (build 68)
+### Improvements
+- Switch the version picker to a version as soon as it is added from Lunar Client
+- Keep the current selection when a saved login is refreshed
+
+<br>
+
 ## Cosmetics Manager v1.7.5 (build 67)
 ### Features
 - Add the Pounce, Winter Wings and Cold Shoulder capes from the Snowball Showdown event

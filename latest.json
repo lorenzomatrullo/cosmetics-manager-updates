@@ -1,10 +1,10 @@
 {
-  "version": "1.7.5",
-  "build": "67.7f43007",
-  "sha256": "9a38daae896e8ca33ac1cd99517f21c35003b6470ab56b88daa2ba7deb5b2d52",
-  "size": 166487552,
+  "version": "1.7.6",
+  "build": "68.fb29bbf",
+  "sha256": "d45ba2ccc90c70a7550ca22bd584167f6b7ddff645b75ebae93d29e9d9834cff",
+  "size": 166488064,
   "url": "https://github.com/lorenzomatrullo/cosmetics-manager-updates/releases/download/latest/CosmeticsManagerSetup.exe",
-  "notes": "### Features\n- Add the Pounce, Winter Wings and Cold Shoulder capes from the Snowball Showdown event\n\n### Improvements\n- Name, describe and date them from the Minecraft Wiki",
-  "published": "2026-12-23T09:46:10.144Z",
-  "signature": "XbNeywH+PakGAKQfsYQ7RBociZx3ks4qOR2WXHACKntJz3Owef7iuZDzQDZl1hPUTXBtFJK+zVwQklTrjBlsDA=="
+  "notes": "### Improvements\n- Switch the version picker to a version as soon as it is added from Lunar Client\n- Keep the current selection when a saved login is refreshed",
+  "published": "2026-12-23T09:59:54.995Z",
+  "signature": "/YuGX7LT6YpmWewWsWXjkO8lUfpmrtWUXGVNMySNomkCyJMJiImgnVmjAKYiiNYGmtjf+8qwf13ZGJxtOPg7AA=="
 }
