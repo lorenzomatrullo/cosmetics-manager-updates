@@ -1,4 +1,13 @@
 # Cosmetics Manager – Release Notes
+## Cosmetics Manager v1.7.7 (build 69)
+### Features
+- Add the Avalanche Cape, the grand prize of the Snowball Showdown event
+
+### Improvements
+- Name, describe and date it from the Minecraft Wiki
+
+<br>
+
 ## Cosmetics Manager v1.7.6 (build 68)
 ### Improvements
 - Switch the version picker to a version as soon as it is added from Lunar Client

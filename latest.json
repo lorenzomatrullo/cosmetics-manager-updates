@@ -1,10 +1,10 @@
 {
-  "version": "1.7.6",
-  "build": "68.fb29bbf",
-  "sha256": "d45ba2ccc90c70a7550ca22bd584167f6b7ddff645b75ebae93d29e9d9834cff",
-  "size": 166488064,
+  "version": "1.7.7",
+  "build": "69.671c6d4",
+  "sha256": "57b6302c15953ec2bd111a3e74887644b2c6e9e9b1063654679b370ed694adb6",
+  "size": 166489600,
   "url": "https://github.com/lorenzomatrullo/cosmetics-manager-updates/releases/download/latest/CosmeticsManagerSetup.exe",
-  "notes": "### Improvements\n- Switch the version picker to a version as soon as it is added from Lunar Client\n- Keep the current selection when a saved login is refreshed",
-  "published": "2026-12-23T09:59:54.995Z",
-  "signature": "/YuGX7LT6YpmWewWsWXjkO8lUfpmrtWUXGVNMySNomkCyJMJiImgnVmjAKYiiNYGmtjf+8qwf13ZGJxtOPg7AA=="
+  "notes": "### Features\n- Add the Avalanche Cape, the grand prize of the Snowball Showdown event\n\n### Improvements\n- Name, describe and date it from the Minecraft Wiki",
+  "published": "2026-12-27T13:18:09.078Z",
+  "signature": "GF51kZQ1skqR5CgU0XEv+13TxehEOGM/wx3inPy5UnZOF+39OZ6fJkWd+WoLWvSRDdCwjYSqbVPBQ1fjC5F4Bg=="
 }
