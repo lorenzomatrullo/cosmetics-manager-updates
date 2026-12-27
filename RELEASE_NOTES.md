@@ -1,4 +1,11 @@
 # Cosmetics Manager – Release Notes
+## Cosmetics Manager v1.7.8 (build 70)
+### Fixes
+- Fix Lunar Client versions not starting after the launcher update to 3.8.12
+- Repair saved versions automatically, with no new login needed
+
+<br>
+
 ## Cosmetics Manager v1.7.7 (build 69)
 ### Features
 - Add the Avalanche Cape, the grand prize of the Snowball Showdown event
