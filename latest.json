@@ -1,10 +1,10 @@
 {
-  "version": "1.7.8",
-  "build": "70.6f1d4c1",
-  "sha256": "3a275ef78205d20a543a69906e6a858999668aca28d270c8e37e88085b49391c",
-  "size": 166490112,
+  "version": "1.7.9",
+  "build": "71.a0d24fd",
+  "sha256": "fb56c327dc1677ba61ccffe4e718e8c1023168ce315a842607adf067a0e0e84d",
+  "size": 166492160,
   "url": "https://github.com/lorenzomatrullo/cosmetics-manager-updates/releases/download/latest/CosmeticsManagerSetup.exe",
-  "notes": "### Fixes\n- Fix Lunar Client versions not starting after the launcher update to 3.8.12\n- Repair saved versions automatically, with no new login needed",
-  "published": "2026-12-27T13:49:02.749Z",
-  "signature": "/kosie3EWyFN82PUZ5F85eQUecGFtmKZlpeehRQUVzABUZtiv1elhCxRtkMcQtSaJ3UlktsKJCi7jV5ARp0nDQ=="
+  "notes": "### Features\n- Show a clear message when a saved version can't start\n\n### Fixes\n- Fix Fabric versions not starting after being added from Lunar Client\n- Fix unlocks and the pinned server missing on Lunar's new Fabric client\n- Fix the star beside the pinned server after the latest Lunar update\n- Fix Keystrokes in menus after the latest Lunar update\n- Fix SpecLook on Codework after the latest Lunar update",
+  "published": "2026-12-29T10:34:16.423Z",
+  "signature": "d7A2XF0/a7Gzo6Wozh1q/nD/EsueWE1gSuXRQGCXIhI6Eey9zvTY0Wt/mhqNjLicDU/o5hG8tAEsygGDu7rPCw=="
 }

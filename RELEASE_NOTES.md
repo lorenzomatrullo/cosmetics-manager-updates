@@ -1,4 +1,17 @@
 # Cosmetics Manager – Release Notes
+## Cosmetics Manager v1.7.9 (build 71)
+### Features
+- Show a clear message when a saved version can't start
+
+### Fixes
+- Fix Fabric versions not starting after being added from Lunar Client
+- Fix unlocks and the pinned server missing on Lunar's new Fabric client
+- Fix the star beside the pinned server after the latest Lunar update
+- Fix Keystrokes in menus after the latest Lunar update
+- Fix SpecLook on Codework after the latest Lunar update
+
+<br>
+
 ## Cosmetics Manager v1.7.8 (build 70)
 ### Fixes
 - Fix Lunar Client versions not starting after the launcher update to 3.8.12
