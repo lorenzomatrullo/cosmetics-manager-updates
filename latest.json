@@ -1,10 +1,10 @@
 {
-  "version": "1.7.9",
-  "build": "71.a0d24fd",
-  "sha256": "fb56c327dc1677ba61ccffe4e718e8c1023168ce315a842607adf067a0e0e84d",
-  "size": 166492160,
+  "version": "1.8.0",
+  "build": "72.030fcdb",
+  "sha256": "ebf98eac1f2aef7069ac5241fa64e61788c8a74ce20192b6d7d01de863b7bbfc",
+  "size": 166504448,
   "url": "https://github.com/lorenzomatrullo/cosmetics-manager-updates/releases/download/latest/CosmeticsManagerSetup.exe",
-  "notes": "### Features\n- Show a clear message when a saved version can't start\n\n### Fixes\n- Fix Fabric versions not starting after being added from Lunar Client\n- Fix unlocks and the pinned server missing on Lunar's new Fabric client\n- Fix the star beside the pinned server after the latest Lunar update\n- Fix Keystrokes in menus after the latest Lunar update\n- Fix SpecLook on Codework after the latest Lunar update",
-  "published": "2026-12-29T10:34:16.423Z",
-  "signature": "d7A2XF0/a7Gzo6Wozh1q/nD/EsueWE1gSuXRQGCXIhI6Eey9zvTY0Wt/mhqNjLicDU/o5hG8tAEsygGDu7rPCw=="
+  "notes": "### Features\n- Add a Vanilla home page switch to the Lunar Client view\n- Show Minecraft's own panorama with no theme, blur or parallax picture\n\n### Improvements\n- Hide Lunar's buttons, notices and effects on the home page\n- Remove the Your Servers and Discover picker from the servers page\n- Describe the switch in the README and build guide\n- Cover the new launch flag and home page patches",
+  "published": "2027-01-01T12:27:58.319Z",
+  "signature": "gELDw1eT4PawnmG2fv3qK82hSc2OY68Dft3ZIIyjdfDAXrLYTr++BRP56KOKLckyghwXnkbLAKwaywkXWJIaCA=="
 }

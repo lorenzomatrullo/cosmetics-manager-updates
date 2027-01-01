@@ -1,4 +1,17 @@
 # Cosmetics Manager – Release Notes
+## Cosmetics Manager v1.8.0 (build 72)
+### Features
+- Add a Vanilla home page switch to the Lunar Client view
+- Show Minecraft's own panorama with no theme, blur or parallax picture
+
+### Improvements
+- Hide Lunar's buttons, notices and effects on the home page
+- Remove the Your Servers and Discover picker from the servers page
+- Describe the switch in the README and build guide
+- Cover the new launch flag and home page patches
+
+<br>
+
 ## Cosmetics Manager v1.7.9 (build 71)
 ### Features
 - Show a clear message when a saved version can't start
